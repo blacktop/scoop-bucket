@@ -1,19 +1,19 @@
 {
-    "version": "3.1.756",
+    "version": "3.1.757",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.756/ipsw_3.1.756_windows_x86_64.zip",
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.757/ipsw_3.1.757_windows_x86_64.zip",
             "bin": [
                 "ipsw.exe"
             ],
-            "hash": "20e0933df31a0167bcd96675af8a307100d7cb8ed0a94a8a748f6839ac030d1a"
+            "hash": "128852cccd23901b9fe3ff8cf74baf7d313aaf4268fd559294406c661c067919"
         },
         "arm64": {
-            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.756/ipsw_3.1.756_windows_arm64.zip",
+            "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.757/ipsw_3.1.757_windows_arm64.zip",
             "bin": [
                 "ipsw.exe"
             ],
-            "hash": "5e8f0d5dd41f0d15c4885b8ca1484ed5c6e75467858a1a7dd4088640579b98a7"
+            "hash": "b048c325ced9d2fc8168a61870dd0ea97d22c50668526615c89d1f2d4058473e"
         }
     },
     "homepage": "https://blacktop.github.io/ipsw",
