@@ -1,19 +1,19 @@
 {
-    "version": "1.0.35",
+    "version": "1.0.36",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/blacktop/go-apfs/releases/download/v1.0.35/go-apfs_1.0.35_windows_x86_64.zip",
+            "url": "https://github.com/blacktop/go-apfs/releases/download/v1.0.36/go-apfs_1.0.36_windows_x86_64.zip",
             "bin": [
                 "apfs.exe"
             ],
-            "hash": "a7b99bc00b15e3c111506218cdff373b240a4bee998a0ee0ce8639991b8760dc"
+            "hash": "e52f5ac5fd7ea82b8563accc1696a3c05d35aa544822c57c6ac3e065958ba493"
         },
         "arm64": {
-            "url": "https://github.com/blacktop/go-apfs/releases/download/v1.0.35/go-apfs_1.0.35_windows_arm64.zip",
+            "url": "https://github.com/blacktop/go-apfs/releases/download/v1.0.36/go-apfs_1.0.36_windows_arm64.zip",
             "bin": [
                 "apfs.exe"
             ],
-            "hash": "308c37b098d78408f2a21a7cb282080478b504229ec586208716a04e0e3992c4"
+            "hash": "97b5eb52b0522344a4bd858dde5a14860541cd778b025fbe7b4fceb2ed2257d0"
         }
     },
     "homepage": "https://github.com/blacktop/go-apfs",
