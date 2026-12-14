@@ -6,14 +6,14 @@
             "bin": [
                 "ipswd.exe"
             ],
-            "hash": "0b194a0e43a5081cc60160e8a8c2b7d517c74b25b6c0c91f780c73db34f211d8"
+            "hash": "7b8daf82a63620e18eec536f0aee8e322732b9ac2eeb80280a13e17374b56bda"
         },
         "arm64": {
             "url": "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipswd_3.1.762_windows_arm64.zip",
             "bin": [
                 "ipswd.exe"
             ],
-            "hash": "e0721546609fe7205e17aee491a433eaed7872d45b5bf665caa14ee320bf0ec6"
+            "hash": "6f9726d1262e0c60bf65970213a815b1469af0272bb73d45833d3800c284051a"
         }
     },
     "homepage": "https://blacktop.github.io/ipsw",
